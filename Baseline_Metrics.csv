@@ -1,0 +1,6 @@
+Metric,Value,Unit
+Total recorded electricity consumption,959636.7100000001,kWh
+Total recorded CO2,403.81000000000006,tCO2
+Average daily electricity consumption,2629.141671232877,kWh/day
+Maximum daily electricity consumption,7353.84,kWh/day
+Maximum 15-minute interval consumption,157.18,kWh per recorded interval

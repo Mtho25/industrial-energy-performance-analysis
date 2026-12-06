@@ -1,0 +1,4 @@
+Load_Type,Average_Lagging_PF,Average_Leading_PF,Average_CO2,Total_CO2,Average_Usage
+Light_Load,69.68,85.409,0.003,46.15,8.626
+Maximum_Load,91.013,95.726,0.027,195.61,59.265
+Medium_Load,93.065,73.909,0.017,162.05,38.445

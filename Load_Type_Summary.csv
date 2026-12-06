@@ -1,0 +1,4 @@
+Load_Type,Total_Usage_kWh,Average_Usage_kWh,Median_Usage_kWh,Total_CO2,Record_Count
+Light_Load,155892.81,8.626206839309429,3.31,46.15,18072
+Maximum_Load,430977.36,59.26531353135314,56.63,195.61,7272
+Medium_Load,372766.54,38.44539397689769,34.435,162.05,9696
